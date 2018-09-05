@@ -1,3 +1,7 @@
+## Introduction
+
+When you work on the project always checkout from the ***development*** branch or in specific circumstances like doing a ***hotfix*** check out from the *master* branch. Never work on the ***development*** or ***master*** branch directly!
+
 ## Naming Branches
 
 Please name your branches in the format `<type>[-ticketnr]/<initials>/<branch-name>`
