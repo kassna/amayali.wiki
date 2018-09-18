@@ -1,3 +1,0 @@
-- **`master`**: The current *stable* release of the application. This should be stable enough for production use by our customer and gets deployed to the production server as soon as the *development* branch gets merged into it.
-
-- **`develop`**: The current *development* branch. Pull-Requests get merged into this branch so it's constantly at the bleeding-edge of development, however this makes it less stable. It gets deployed to the development server on each merge (if there is an development server) and is merged into `master` when we want to release.
