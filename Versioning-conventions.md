@@ -4,7 +4,7 @@ When you work on the project always checkout from the ***development*** branch o
 
 ## Naming Branches
 
-Please name your branches in the format `<type>[-ticketnr]/<initials>/<branch-name>`
+Please name your branches in the format `<type>[-ticketnr]/<branch-name>`
 
 where `<type>` can be one of
 
@@ -17,11 +17,11 @@ where `<type>` can be one of
 - refactoring
 - removal
 
-and `<initials>` is comprised of the first letter of your first name and the first two letters of your last name (e.g. Matthias Bräuer -> mbr). The ticket number is optional, but include it if the branch addresses a ticket. Avoid verbs in branch names. Examples:
+and the ticket number is optional, but include it if the branch addresses a ticket. Avoid verbs in branch names. Examples:
 
-- `feature-128/mbr/paypal-plus-integration`
-- `bugfix-58/mbr/entity-fixes`
-- `update/mbr/node-dependencies`
+- `feature-128/paypal-plus-integration`
+- `bugfix-58/entity-fixes`
+- `update/node-dependencies`
 
 If you don't need the branch after merging, delete it.
 
